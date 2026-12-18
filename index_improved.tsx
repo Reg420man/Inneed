@@ -26,19 +26,19 @@ import ErrorBoundary from './components/ErrorBoundary';
 import OfflineNotice from './components/OfflineNotice';
 
 // Lazy load screens for better performance
-const HomeScreen = lazy(() => import('./screens/HomeScreen'));
-const ProfileScreen = lazy(() => import('./screens/ProfileScreen'));
-const MessagesScreen = lazy(() => import('./screens/MessagesScreen'));
-const ExploreScreen = lazy(() => import('./screens/ExploreScreen'));
-const LoginScreen = lazy(() => import('./screens/LoginScreen'));
-const SignupScreen = lazy(() => import('./screens/SignupScreen'));
+const HomeScreen = lazy(() => import('./HomeScreen'));
+const ProfileScreen = lazy(() => import('./ProfileScreen'));
+const MessagesScreen = lazy(() => import('./MessagesScreen'));
+const ExploreScreen = lazy(() => import('./ExploreScreen'));
+const LoginScreen = lazy(() => import('./LoginScreen'));
+const SignupScreen = lazy(() => import('./SignupScreen'));
 const ForgotPasswordScreen = lazy(() => import('./ForgotPasswordScreen'));
-const ChatScreen = lazy(() => import('./screens/ChatScreen'));
+const ChatScreen = lazy(() => import('./ChatScreen'));
 const NotificationPreferencesScreen = lazy(() => import('./NotificationPreferencesScreen'));
 
 // Components
 import TabBar from './TabBar';
-import BoostModal from './components/BoostModal';
+import BoostModal from './BoostModal';
 import OfferHelpModal from './OfferHelpModal';
 import PremiumModal from './PremiumModal';
 import CreateRequestModal from './CreateRequestModal';
