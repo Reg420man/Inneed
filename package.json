@@ -1,1 +1,37 @@
-{"name":"InNeed","version":"1.0.0","description":"An InNeed app built with React Native, Expo, Supabase, and Stripe","main":"index.js","scripts":{"start":"expo start","build":"expo build","lint":"eslint .","test":"jest"},"dependencies":{"expo":"~49.0.0","react":"18.2.0","react-dom":"18.2.0","react-native":"0.71.0","@supabase/supabase-js":"^2.0.0","@stripe/stripe-react-native":"^0.14.0"},"devDependencies":{"eslint":"^8.32.0","prettier":"^2.8.0","jest":"^29.0.0"},"repository":{"type":"git","url":"https://github.com/owner/InNeed.git"},"keywords":["react-native","expo","supabase","stripe"],"author":"Reg420man","license":"MIT"}
+{
+  "name": "inneed-marketplace",
+  "version": "1.0.0",
+  "private": true,
+  "main": "node_modules/expo/AppEntry.js",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@react-native-async-storage/async-storage": "1.23.1",
+    "@react-native-community/netinfo": "11.4.1",
+    "@stripe/stripe-react-native": "0.38.6",
+    "@supabase/supabase-js": "^2.49.1",
+    "expo": "~52.0.0",
+    "expo-build-properties": "~0.13.2",
+    "expo-constants": "~17.0.3",
+    "expo-image-picker": "~16.0.4",
+    "expo-location": "~18.0.4",
+    "expo-notifications": "~0.29.11",
+    "expo-secure-store": "~14.0.0",
+    "expo-status-bar": "~2.0.0",
+    "expo-updates": "~0.26.10",
+    "react": "18.3.1",
+    "react-native": "0.76.5",
+    "react-native-google-mobile-ads": "^14.7.2",
+    "react-native-safe-area-context": "4.12.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.25.2",
+    "@types/react": "~18.3.12",
+    "typescript": "^5.3.3"
+  }
+}
