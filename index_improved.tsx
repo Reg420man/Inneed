@@ -15,13 +15,13 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import NetInfo from '@react-native-community/netinfo';
 import * as Updates from 'expo-updates';
-import { COLORS, BOOST_PRICES, TRANSACTION_FEE } from './lib/constants';
+import { COLORS, BOOST_PRICES, TRANSACTION_FEE } from './constants';
 import { AuthProvider } from './AuthContext';
 import { NotificationProvider } from './NotificationContext';
-import { getOrCreateMessageThread, fetchAcceptedHelpers, MessageThread } from './lib/database';
-import { supabase } from './lib/supabase';
-import { validatePrice, sanitizeInput, debounce, rateLimit } from './lib/utils';
-import { trackEvent, trackScreenView } from './lib/analytics';
+import { getOrCreateMessageThread, fetchAcceptedHelpers, MessageThread } from './database';
+import { supabase } from './supabase';
+import { validatePrice, sanitizeInput, debounce, rateLimit } from './utils';
+import { trackEvent, trackScreenView } from './analytics';
 import ErrorBoundary from './components/ErrorBoundary';
 import OfflineNotice from './components/OfflineNotice';
 
@@ -32,19 +32,19 @@ const MessagesScreen = lazy(() => import('./screens/MessagesScreen'));
 const ExploreScreen = lazy(() => import('./screens/ExploreScreen'));
 const LoginScreen = lazy(() => import('./screens/LoginScreen'));
 const SignupScreen = lazy(() => import('./screens/SignupScreen'));
-const ForgotPasswordScreen = lazy(() => import('./screens/ForgotPasswordScreen'));
+const ForgotPasswordScreen = lazy(() => import('./ForgotPasswordScreen'));
 const ChatScreen = lazy(() => import('./screens/ChatScreen'));
-const NotificationPreferencesScreen = lazy(() => import('./screens/NotificationPreferencesScreen'));
+const NotificationPreferencesScreen = lazy(() => import('./NotificationPreferencesScreen'));
 
 // Components
-import TabBar from './components/TabBar';
+import TabBar from './TabBar';
 import BoostModal from './components/BoostModal';
-import OfferHelpModal from './components/OfferHelpModal';
-import PremiumModal from './components/PremiumModal';
-import CreateRequestModal from './components/CreateRequestModal';
-import CompleteHelpModal from './components/CompleteHelpModal';
-import RewardedAdModal from './components/RewardedAdModal';
-import UpdatePrompt from './components/UpdatePrompt';
+import OfferHelpModal from './OfferHelpModal';
+import PremiumModal from './PremiumModal';
+import CreateRequestModal from './CreateRequestModal';
+import CompleteHelpModal from './CompleteHelpModal';
+import RewardedAdModal from './RewardedAdModal';
+import UpdatePrompt from './UpdatePrompt';
 
 type AuthScreen = 'login' | 'signup' | 'forgot-password' | null;
 type TabType = 'home' | 'search' | 'messages' | 'profile';
