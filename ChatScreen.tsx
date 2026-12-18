@@ -1,7 +1,7 @@
 import React from 'react';
 import { StyleSheet, Text, TouchableOpacity, View } from 'react-native';
-import { COLORS } from '../lib/constants';
-import { MessageThread } from '../lib/database';
+import { COLORS } from '../constants';
+import { MessageThread } from '../database';
 
 export interface ChatScreenProps {
   conversation: MessageThread;
