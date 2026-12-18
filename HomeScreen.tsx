@@ -1,6 +1,6 @@
 import React from 'react';
 import { ScrollView, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
-import { COLORS } from '../lib/constants';
+import { COLORS } from '../constants';
 
 export interface HomeScreenProps {
   onOfferHelp: (request: any) => void;
